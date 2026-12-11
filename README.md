@@ -173,5 +173,6 @@ Aşağıdakiler laboratuvar sırasında gerçekten yaşadığım sorunlardır.
 ## İletişim
 
 **Can Görkem Ceyhan**
-GitHub: [cangorkemceyhan](https://github.com/cangorkemceyhan)
-LinkedIn: [cangorkemceyhan](https://www.linkedin.com/in/cangorkemceyhan)
+
+- GitHub: [cangorkemceyhan](https://github.com/cangorkemceyhan)
+- LinkedIn: [cangorkemceyhan](https://www.linkedin.com/in/cangorkemceyhan)
